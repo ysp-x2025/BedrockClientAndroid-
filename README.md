@@ -1,2 +1,0 @@
-# BedrockClientAndroid-
-Hhhhh
